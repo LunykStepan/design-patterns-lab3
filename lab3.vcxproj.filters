@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Header Files\chain_of_responsibility">
+      <UniqueIdentifier>{79bf046c-4078-47a3-bfa9-0b04319157a3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\command">
+      <UniqueIdentifier>{b867d732-7d2a-4ab6-966f-1463b4b8c620}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\iterator">
+      <UniqueIdentifier>{a931c95f-fe09-4eda-9574-53ec4140b784}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\mediator">
+      <UniqueIdentifier>{a20bc142-e190-459d-8ddd-d72469a76b6a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\memento">
+      <UniqueIdentifier>{5cac4ab8-a349-4059-8294-2ba6a55a521d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\observer">
+      <UniqueIdentifier>{e0b9db8b-3a89-40ec-a36f-c0eca53a1aef}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\state">
+      <UniqueIdentifier>{887138a5-be38-412b-a25a-0a4455c9b694}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\strategy">
+      <UniqueIdentifier>{89dec9d2-8fb3-4b9f-a1da-7007c479ee8e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\template_method">
+      <UniqueIdentifier>{2544229e-f789-4573-97fe-85134da45d3d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\visitor">
+      <UniqueIdentifier>{8b1bfc91-035b-4b3e-826d-a5b0b9583b28}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="lab3.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="chain_of_responsibility.h">
+      <Filter>Header Files\chain_of_responsibility</Filter>
+    </ClInclude>
+    <ClInclude Include="command.h">
+      <Filter>Header Files\command</Filter>
+    </ClInclude>
+    <ClInclude Include="iterator.h">
+      <Filter>Header Files\iterator</Filter>
+    </ClInclude>
+    <ClInclude Include="mediator.h">
+      <Filter>Header Files\mediator</Filter>
+    </ClInclude>
+    <ClInclude Include="memento.h">
+      <Filter>Header Files\memento</Filter>
+    </ClInclude>
+    <ClInclude Include="visitor.h">
+      <Filter>Header Files\visitor</Filter>
+    </ClInclude>
+    <ClInclude Include="template_method.h">
+      <Filter>Header Files\template_method</Filter>
+    </ClInclude>
+    <ClInclude Include="strategy.h">
+      <Filter>Header Files\strategy</Filter>
+    </ClInclude>
+    <ClInclude Include="state.h">
+      <Filter>Header Files\state</Filter>
+    </ClInclude>
+    <ClInclude Include="observer.h">
+      <Filter>Header Files\observer</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
